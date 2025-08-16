@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Buddy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="tempBox">
+        <h1>🌡️ My Cool Temperature Buddy</h1>
+
+        <!-- User Input -->
+        <input type="text" id="tempInputBox" placeholder="Type a number here...">
+
+        <!-- Pick a unit -->
+        <select id="unitChooser">
+            <option value="c">Celsius (°C)</option>
+            <option value="f">Fahrenheit (°F)</option>
+            <option value="k">Kelvin (K)</option>
+        </select>
+
+        <!-- Magic Button -->
+        <button id="btnDoMagic">✨ Convert It!</button>
+
+        <!-- Result Area -->
+        <div id="resultArea">👉 Your answer will pop here</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
